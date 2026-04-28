@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>SERA - Emergency Allocator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>🚨 Emergency Request</h2>
+
+<form id="requestForm">
+  <input type="text" id="location" placeholder="Enter Location" required><br><br>
+
+  <select id="type">
+    <option value="ambulance">Ambulance</option>
+    <option value="food">Food</option>
+    <option value="rescue">Rescue</option>
+  </select><br><br>
+
+  <select id="priority">
+    <option value="high">High</option>
+    <option value="medium">Medium</option>
+    <option value="low">Low</option>
+  </select><br><br>
+
+<button type="submit">Request Help</button>
+
+</form>
+
+<h2>📊 Allocation Status</h2>
+<ul id="statusList"></ul>
+
+<script src="app.js"></script>
+
+</body>
+</html>
